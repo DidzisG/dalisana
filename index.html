@@ -118,6 +118,10 @@ input:focus-visible{outline:none;border-color:var(--sky);box-shadow:0 0 0 4px co
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.1)}100%{transform:scale(1)}}
 .stars svg{animation:pop .4s ease-out both}
+.fun{font-size:3.2rem;line-height:1;display:flex;gap:6px}
+.fun span{display:inline-block;animation:wiggle 1.6s ease-in-out infinite}
+.fun span:nth-child(2){animation-delay:.2s} .fun span:nth-child(3){animation-delay:.4s}
+@keyframes wiggle{0%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-12deg) translateY(-6px)}75%{transform:rotate(12deg) translateY(-3px)}}
 </style>
 </head>
 <body>
@@ -254,9 +258,12 @@ $("form").addEventListener("submit",e=>{
     li.querySelector(".extra").innerHTML=`<p class="fix">${yours}Pareizi: <b>${right}</b></p>`+renderSolution(t);
   });
   const tot=tasks.length,p=ok/tot;
-  const stars=ok===tot?3:p>=.7?2:p>=.4?1:0;
-  const head=ok===tot?"Lieliski! Viss pareizi!":p>=.7?"Ļoti labi!":p>=.4?"Labs darbs!":"Turpini trenēties!";
-  $("result").innerHTML=`<div class="stars">${[0,1,2].map(k=>starSvg(k<stars,k*.15)).join("")}</div><h2>${head}</h2>
+  const lvl=ok===tot?3:p>=.7?2:p>=.3?1:0;
+  const stars=lvl;
+  const head=["Mēģini vēl!","Esi uz pareizā ceļa!","Ļoti labi!","Izcili!!"][lvl];
+  const pool=[["🙈","🐌","💪"],["🐢","🚀","😜"],["😎","🦄","👍"],["🤩","🏆","🎉"]][lvl];
+  const fun=pool.map(e=>`<span>${e}</span>`).join("");
+  $("result").innerHTML=`<div class="fun" aria-hidden="true">${fun}</div><div class="stars">${[0,1,2].map(k=>starSvg(k<stars,k*.15)).join("")}</div><h2>${head}</h2>
     <div class="stats"><div class="stat"><small>Pareizi</small><strong>${ok} no ${tot}</strong></div>
     <div class="stat"><small>Laiks</small><strong>${words(elapsed)}</strong></div></div>
     ${ok<tot?`<p style="margin:0;color:var(--muted);font-weight:600">Kļūdainajiem uzdevumiem zemāk ir risinājums.</p>`:""}`;
