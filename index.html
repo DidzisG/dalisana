@@ -37,14 +37,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* start */
 .start{background:var(--card);border:3px solid var(--text);border-radius:28px;box-shadow:0 8px 0 var(--shadow);
   padding:28px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
-.blocks{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-.blocks span{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.9rem;font-weight:800;color:var(--onAccent);
+.blocks{display:flex;gap:6px;flex-wrap:nowrap;justify-content:center}
+.blocks span{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.6rem;font-weight:800;color:var(--onAccent);
   border:3px solid var(--text);transform:rotate(var(--r))}
 h1{margin:0;font-weight:800;font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.05;text-wrap:balance}
 .start p{margin:0;color:var(--muted);max-width:40ch}
 .settings{display:flex;flex-direction:column;align-items:center;gap:12px}
-.seg{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center}
+.seg{display:flex;flex-direction:column;align-items:center;gap:8px}
 .seglbl{font-weight:700;color:var(--muted)}
+.opts{display:flex;flex-wrap:nowrap;gap:10px}
 .opt{font-size:1.4rem;width:64px;height:52px;padding:0;background:var(--card);color:var(--text);box-shadow:0 4px 0 var(--text)}
 .opt[aria-pressed="true"]{background:var(--grape);color:var(--onAccent)}
 .easy{display:flex;align-items:center;gap:10px;cursor:pointer;font-size:1.2rem;background:var(--bg);border:3px solid var(--line);border-radius:16px;padding:6px 14px}
@@ -131,10 +132,12 @@ input:focus-visible{outline:none;border-color:var(--sky);box-shadow:0 0 0 4px co
     <p>Izvēlies, cik uzdevumu risināsi. Kad nospiedīsi "Sākt", sāksies laika skaitīšana.</p>
     <div class="settings">
       <div class="seg" role="group" aria-label="Uzdevumu skaits" id="countGroup">
-        <span class="seglbl">Uzdevumi:</span>
-        <button type="button" class="opt" data-n="5" aria-pressed="false">5</button>
-        <button type="button" class="opt" data-n="10" aria-pressed="true">10</button>
-        <button type="button" class="opt" data-n="15" aria-pressed="false">15</button>
+        <span class="seglbl">Cik uzdevumu?</span>
+        <div class="opts">
+          <button type="button" class="opt" data-n="5" aria-pressed="false">5</button>
+          <button type="button" class="opt" data-n="10" aria-pressed="true">10</button>
+          <button type="button" class="opt" data-n="15" aria-pressed="false">15</button>
+        </div>
       </div>
       <label class="easy" for="easy"><input type="checkbox" id="easy"><span class="box" aria-hidden="true"></span><span><b>Easy</b> · bez atlikuma</span></label>
     </div>
