@@ -14,6 +14,14 @@ Interaktīvi daudzciparu skaitļu dalīšanas uzdevumi 4. klases skolēniem. Lap
 6. Kad ievadīts pēdējais cipars, hronometrs apstājas un parāda izpildes laiku.
 7. Nospied **Iesniegt** un apskati rezultātu.
 
+## Uz tāfeles
+
+Poga **Uz tāfeles** ir domāta projektoram. Tā rāda pa vienam uzdevumam visā ekrānā, bez laika skaitīšanas.
+
+- **Nākamais solis** atklāj nākamo stabiņa rindu un tās skaidrojumu, **Soli atpakaļ** to paslēpj.
+- **Iepriekšējais** un **Nākamais** pārslēdz uzdevumus.
+- Soļus var pārslēgt arī ar bultiņām ← → vai prezentāciju pulti.
+
 ## Rezultāts
 
 | Pareizi | Uzraksts | |
