@@ -125,8 +125,8 @@ input:focus-visible{outline:none;border-color:var(--sky);box-shadow:0 0 0 4px co
 
 /* board mode: one task fills the screen, the solution is revealed row by row */
 body.onboard{overflow:hidden}
-.starts{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
-.toboard{font-size:1.3rem;padding:10px 24px;background:var(--card);color:var(--text)}
+.guide{align-self:stretch;margin-top:22px;padding-top:20px;border-top:3px dashed var(--line);display:flex;flex-direction:column;align-items:center;gap:12px}
+.toboard{font-size:1.1rem;padding:6px 20px;background:var(--card);color:var(--text)}
 .board{position:fixed;inset:0;z-index:20;background:var(--bg);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(8px,1.6vh,20px);
   padding:max(12px,env(safe-area-inset-top,0px)) max(clamp(12px,2vw,36px),env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(clamp(12px,2vw,36px),env(safe-area-inset-left,0px))}
 .board button{font-size:clamp(1rem,1.5vw,1.8rem);padding:.35em 1em;background:var(--card);color:var(--text)}
@@ -187,11 +187,11 @@ body.onboard{overflow:hidden}
       </div>
       <label class="easy" for="easy"><input type="checkbox" id="easy"><span class="box" aria-hidden="true"></span><span><b>Easy</b> · bez atlikuma</span></label>
     </div>
-    <div class="starts">
-      <button type="button" class="big" id="startBtn">Sākt</button>
-      <button type="button" class="toboard" id="boardBtn">Uz tāfeles</button>
+    <button type="button" class="big" id="startBtn">Sākt</button>
+    <div class="guide">
+      <p>Pamācība pa vienam uzdevumam visā ekrānā parāda, kā dalīt soli pa solim.</p>
+      <button type="button" class="toboard" id="boardBtn">Pamācība</button>
     </div>
-    <p>"Uz tāfeles" rāda pa vienam uzdevumam visā ekrānā, un risinājums atklājas soli pa solim.</p>
   </section>
 
   <section class="result" id="result" hidden aria-live="polite"></section>
@@ -211,7 +211,7 @@ body.onboard{overflow:hidden}
   </form>
 </div>
 
-<section class="board" id="board" hidden aria-label="Uz tāfeles">
+<section class="board" id="board" hidden aria-label="Pamācība">
   <div class="btop">
     <button type="button" id="bExit">Beigt</button>
     <span class="bcount" id="bCount"></span>
