@@ -1,17 +1,26 @@
 # ➗ Dalīšana rakstos
 
-Interaktīvi trīsciparu skaitļu dalīšanas uzdevumi 4. klases skolēniem. Lapa darbojas pārlūkā gan datorā, gan telefonā, un tai nav vajadzīga reģistrācija vai instalēšana.
+Interaktīvi daudzciparu skaitļu dalīšanas uzdevumi 4. klases skolēniem. Lapa darbojas pārlūkā gan datorā, gan telefonā, un tai nav vajadzīga reģistrācija vai instalēšana.
 
 **▶️ Atvērt: [didzisg.github.io/dalisana](https://didzisg.github.io/dalisana/)**
 
 ## Kā tas strādā
 
 1. Izvēlies, cik uzdevumu risināsi: **5**, **10** vai **15**.
-2. Ja vēlies vieglākus uzdevumus, atzīmē **Easy**, tad visi skaitļi dalās bez atlikuma.
-3. Nospied **Sākt**. Parādās uzdevumi, un sāk skaitīt laiks.
-4. Katram uzdevumam ieraksti dalījumu un atlikumu. Kursors pats pāriet uz nākamo lauku.
-5. Kad ievadīts pēdējais cipars, hronometrs apstājas un parāda izpildes laiku.
-6. Nospied **Iesniegt** un apskati rezultātu.
+2. Izvēlies, cik ciparu ir dalāmajam (**3**, **4** vai **5**) un dalītājam (**1** vai **2**).
+3. Ja vēlies vieglākus uzdevumus, atzīmē **Easy**, tad visi skaitļi dalās bez atlikuma.
+4. Nospied **Sākt**. Parādās uzdevumi, un sāk skaitīt laiks.
+5. Katram uzdevumam ieraksti dalījumu un atlikumu. Kursors pats pāriet uz nākamo lauku.
+6. Kad ievadīts pēdējais cipars, hronometrs apstājas un parāda izpildes laiku.
+7. Nospied **Iesniegt** un apskati rezultātu.
+
+## Uz tāfeles
+
+Poga **Uz tāfeles** ir domāta projektoram. Tā rāda pa vienam uzdevumam visā ekrānā, bez laika skaitīšanas.
+
+- **Nākamais solis** atklāj nākamo stabiņa rindu un tās skaidrojumu, **Soli atpakaļ** to paslēpj.
+- **Iepriekšējais** un **Nākamais** pārslēdz uzdevumus.
+- Soļus var pārslēgt arī ar bultiņām ← → vai prezentāciju pulti.
 
 ## Rezultāts
 
@@ -31,7 +40,7 @@ Pie katras kļūdainas atbildes parādās:
 
 ## Uzdevumi
 
-- Dalāmais ir trīsciparu skaitlis (100–999), dalītājs ir viencipara skaitlis (2–9).
+- Dalāmais ir trīsciparu, četrciparu vai piecciparu skaitlis, dalītājs ir viencipara (2–9) vai divciparu skaitlis (11–99).
 - Uzdevumi katru reizi tiek ģenerēti no jauna un neatkārtojas vienā komplektā.
 - Parastajā režīmā katram uzdevumam ir atlikums, Easy režīmā atlikuma nav.
 
